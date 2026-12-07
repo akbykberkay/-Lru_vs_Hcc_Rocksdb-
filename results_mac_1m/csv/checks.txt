@@ -1,0 +1,16 @@
+runs: 132 repetitions of 44 configurations
+[PASS] measured lookups == threads x reads (0 mismatches)
+[FAIL] 1-thread runs with identical warm-up cache state in W and WM: 13/18 (0 runs had a warm-up shorter than 10 s, so no fresh snapshot)
+[INFO] multi-thread runs: |cache entries after warm-up, WM - W| / entries: median 0.00e+00, max 0.00e+00
+[INFO] multi-thread runs: warm-up data misses vary across repetitions by at most 0.0e+00 of the measured data accesses (bound on the W-subtraction error)
+[INFO] multi-thread runs: warm-up index misses vary across repetitions by at most 0.0e+00 of the measured index accesses (bound on the W-subtraction error)
+[INFO] multi-thread runs: warm-up filter misses vary across repetitions by at most 0.0e+00 of the measured filter accesses (bound on the W-subtraction error)
+[PASS] applied cache type / capacity / shard bits match the request (0 mismatches)
+[PASS] direct reads enabled in every run
+[PASS] 1-thread configurations: repetitions agree on miss counts (exactly in 6/6; max difference 0.0e+00 of the accesses)
+[INFO] throughput coefficient of variation across repetitions: median 0.012, max 0.040
+         0.040  fixed_hyper_clock_cache__c1024M__s2__r0.5__t10__x0__n3440000__vfull
+         0.028  auto_hyper_clock_cache__c1024M__s2__r0.5__t10__x0__n3440000__vfull
+         0.027  fixed_hyper_clock_cache__c1024M__s0__r0.5__t10__x0__n3440000__vfull
+         0.023  lru_cache__c1024M__s6__r0.5__t4__x10__n6530000__vfull
+         0.022  auto_hyper_clock_cache__c1024M__s0__r0.5__t10__x0__n3440000__vfull

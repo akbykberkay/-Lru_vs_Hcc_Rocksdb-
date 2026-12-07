@@ -1,0 +1,590 @@
+Initializing RocksDB Options from the specified file
+Initializing RocksDB Options from command-line flags
+Integrated BlobDB: blob cache disabled
+Keys:       64 bytes each (+ 0 bytes user-defined timestamp)
+Values:     440 bytes each (220 bytes after compression)
+Entries:    10000000
+Prefix:    0 bytes
+Keys per prefix:    0
+RawSize:    4806.5 MB (estimated)
+FileSize:   2708.4 MB (estimated)
+Write rate: 0 bytes/second
+Read rate: 0 ops/second
+Compression: NoCompression
+Compression sampling rate: 0
+Memtablerep: SkipListFactory
+Perf Level: 1
+------------------------------------------------
+Initializing RocksDB Options from the specified file
+Initializing RocksDB Options from command-line flags
+Integrated BlobDB: blob cache disabled
+DB path: [/Users/berkay/lru-vs-hcc/data.noindex/db]
+filluniquerandom :      30.492 micros/op 32795 ops/sec 304.916 seconds 10000000 operations;   15.8 MB/s
+Microseconds per write:
+Count: 10000000 Average: 30.4916  StdDev: 395.35
+Min: 0  Median: 0.7055  Max: 224777
+Percentiles: P50: 0.71 P75: 1.30 P99: 1087.53 P99.9: 1710.70 P99.99: 23603.50
+------------------------------------------------------
+[       0,       1 ]  7086737  70.867%  70.867% ##############
+(       1,       2 ]  1377056  13.771%  84.638% ###
+(       2,       3 ]   656206   6.562%  91.200% #
+(       3,       4 ]   299174   2.992%  94.192% #
+(       4,       6 ]   186636   1.866%  96.058% 
+(       6,      10 ]   105677   1.057%  97.115% 
+(      10,      15 ]    60100   0.601%  97.716% 
+(      15,      22 ]    29589   0.296%  98.012% 
+(      22,      34 ]     4921   0.049%  98.061% 
+(      34,      51 ]     1352   0.014%  98.074% 
+(      51,      76 ]      650   0.007%  98.081% 
+(      76,     110 ]      595   0.006%  98.087% 
+(     110,     170 ]      676   0.007%  98.094% 
+(     170,     250 ]      518   0.005%  98.099% 
+(     250,     380 ]      682   0.007%  98.106% 
+(     380,     580 ]      391   0.004%  98.110% 
+(     580,     870 ]      194   0.002%  98.112% 
+(     870,    1300 ]   175622   1.756%  99.868% 
+(    1300,    1900 ]     4710   0.047%  99.915% 
+(    1900,    2900 ]     5472   0.055%  99.970% 
+(    2900,    4400 ]     1346   0.013%  99.983% 
+(    4400,    6600 ]      186   0.002%  99.985% 
+(    6600,    9900 ]       36   0.000%  99.985% 
+(    9900,   14000 ]       38   0.000%  99.986% 
+(   14000,   22000 ]      286   0.003%  99.989% 
+(   22000,   33000 ]     1029   0.010%  99.999% 
+(   33000,   50000 ]      117   0.001% 100.000% 
+(   50000,   75000 ]        3   0.000% 100.000% 
+(  170000,  250000 ]        1   0.000% 100.000% 
+
+flush memtable
+waitforcompaction(/Users/berkay/lru-vs-hcc/data.noindex/db): started
+waitforcompaction(/Users/berkay/lru-vs-hcc/data.noindex/db): finished with status (OK)
+
+Level Files Size(MB)
+--------------------
+  0        0        0
+  1       26       30
+  2       55       63
+  3       99      126
+  4      216      256
+  5      501      511
+  6     1018     1023
+  7     2252     2047
+  8      980      864
+
+
+
+** Compaction Stats [default] **
+Level    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) WPreComp(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  L0      0/0      0.00 KB   0.0      0.0     0.0      0.0       4.8       4.8      4.8       0.0   1.0      0.0    151.2     32.56              8.29      1307    0.025     10M      0       0.0       0.0
+  L1     26/0     30.37 MB   0.9     14.7     4.8      9.9      14.7      14.7      4.8       0.0   3.1    129.8    129.8    115.70             45.22        53    2.183     30M      0       0.0       0.0
+  L2     55/0     62.74 MB   1.0      5.7     3.3      2.4       5.7       5.7      3.3       1.5   1.7    114.7    114.7     50.92             16.23      2256    0.023     11M      0       0.0       0.0
+  L3     99/0    126.47 MB   1.0      4.1     2.4      1.6       4.1       4.1      2.4       2.3   1.7    112.5    112.5     37.19             13.79      1543    0.024   8502K      0       0.0       0.0
+  L4    216/0    255.55 MB   1.0      2.1     1.3      0.8       2.1       2.1      1.3       3.3   1.6    105.5    105.6     20.64              6.97       764    0.027   4428K      0       0.0       0.0
+  L5    501/0    511.03 MB   1.0      0.0     0.0      0.0       0.0       0.0      0.0       4.3   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+  L6   1018/0   1022.81 MB   1.0      0.0     0.0      0.0       0.0       0.0      0.0       3.8   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+  L7   2252/0      2.00 GB   1.0      0.0     0.0      0.0       0.0       0.0      0.0       2.8   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+  L8    980/0    864.12 MB   0.0      0.0     0.0      0.0       0.0       0.0      0.0       0.8   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+ Sum   5147/0      4.80 GB   0.0     26.6    11.9     14.7      31.4      31.4     16.7      18.9   6.5    105.9    125.0    257.01             90.50      5923    0.043     65M      0       0.0       0.0
+ Int      0/0      0.00 KB   0.0     26.1    11.7     14.4      30.7      30.7     16.2      18.7   6.8    105.9    124.2    252.78             89.62      5841    0.043     63M      0       0.0       0.0
+
+** Compaction Stats [default] **
+Priority    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) WPreComp(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Low      0/0      0.00 KB   0.0     26.6    11.9     14.7      26.6      26.6     11.9       0.0   0.0    121.3    121.2    224.45             82.21      4616    0.049     55M      0       0.0       0.0
+High      0/0      0.00 KB   0.0      0.0     0.0      0.0       4.8       4.8      4.8       0.0   0.0      0.0    151.2     32.56              8.29      1307    0.025     10M      0       0.0       0.0
+
+Blob file count: 0, total size: 0.0 GB, garbage size: 0.0 GB, space amp: 0.0
+
+Uptime(secs): 350.7 total, 346.7 interval
+Flush(GB): cumulative 4.806, interval 4.527
+AddFile(GB): cumulative 0.000, interval 0.000
+AddFile(Total Files): cumulative 0, interval 0
+AddFile(L0 Files): cumulative 0, interval 0
+AddFile(Keys): cumulative 0, interval 0
+Cumulative compaction: 31.38 GB write, 91.64 MB/s write, 26.58 GB read, 77.61 MB/s read, 257.0 seconds
+Interval compaction: 30.66 GB write, 90.56 MB/s write, 26.13 GB read, 77.20 MB/s read, 252.8 seconds
+Estimated pending compaction bytes: 0
+Write Stall (count): cf-l0-file-count-limit-delays-with-ongoing-compaction: 210, cf-l0-file-count-limit-stops-with-ongoing-compaction: 0, l0-file-count-limit-delays: 6319, l0-file-count-limit-stops: 0, memtable-limit-delays: 0, memtable-limit-stops: 1576, pending-compaction-bytes-delays: 0, pending-compaction-bytes-stops: 0, total-delays: 6319, total-stops: 1576
+interval: 7797 total count
+Block cache LRUCache@0x796c44018#19258 capacity: 64.00 MB seed: 42 usage: 0.08 KB table_size: 1024 occupancy: 1 collections: 1 last_copies: 1 last_secs: 2.7e-05 secs_since: 350
+Block cache entry stats(count,size,portion): Misc(1,0.00 KB,0%)
+
+** File Read Latency Histogram By Level [default] **
+** Level 0 read latency histogram (micros):
+Count: 3920 Average: 696.7452  StdDev: 286.78
+Min: 158  Median: 711.1769  Max: 3370
+Percentiles: P50: 711.18 P75: 927.05 P99: 1292.16 P99.9: 2660.00 P99.99: 3370.00
+------------------------------------------------------
+(     110,     170 ]        1   0.026%   0.026% 
+(     170,     250 ]      171   4.362%   4.388% #
+(     250,     380 ]      896  22.857%  27.245% #####
+(     380,     580 ]      204   5.204%  32.449% #
+(     580,     870 ]     1521  38.801%  71.250% ########
+(     870,    1300 ]     1108  28.265%  99.515% ######
+(    1300,    1900 ]        9   0.230%  99.745% 
+(    1900,    2900 ]        8   0.204%  99.949% 
+(    2900,    4400 ]        2   0.051% 100.000% 
+
+** Level 1 read latency histogram (micros):
+Count: 24434 Average: 372.6145  StdDev: 333.55
+Min: 1  Median: 232.5564  Max: 6544
+Percentiles: P50: 232.56 P75: 656.51 P99: 1257.96 P99.9: 2421.77 P99.99: 4808.17
+------------------------------------------------------
+[       0,       1 ]       32   0.131%   0.131% 
+(       1,       2 ]      703   2.877%   3.008% #
+(       2,       3 ]     1622   6.638%   9.646% #
+(       3,       4 ]      998   4.084%  13.731% #
+(       4,       6 ]      796   3.258%  16.989% #
+(       6,      10 ]      350   1.432%  18.421% 
+(      10,      15 ]       76   0.311%  18.732% 
+(      15,      22 ]       32   0.131%  18.863% 
+(      22,      34 ]      224   0.917%  19.780% 
+(      34,      51 ]       21   0.086%  19.866% 
+(      51,      76 ]       17   0.070%  19.935% 
+(      76,     110 ]     2010   8.226%  28.162% ##
+(     110,     170 ]     4920  20.136%  48.297% ####
+(     170,     250 ]      532   2.177%  50.475% 
+(     250,     380 ]      161   0.659%  51.134% 
+(     380,     580 ]     4171  17.070%  68.204% ###
+(     580,     870 ]     6294  25.759%  93.963% #####
+(     870,    1300 ]     1364   5.582%  99.546% #
+(    1300,    1900 ]       73   0.299%  99.844% 
+(    1900,    2900 ]       26   0.106%  99.951% 
+(    2900,    4400 ]        9   0.037%  99.988% 
+(    4400,    6600 ]        3   0.012% 100.000% 
+
+** Level 2 read latency histogram (micros):
+Count: 10748 Average: 328.6254  StdDev: 312.19
+Min: 1  Median: 233.3822  Max: 4437
+Percentiles: P50: 233.38 P75: 544.02 P99: 1268.00 P99.9: 1872.97 P99.99: 4287.80
+------------------------------------------------------
+[       0,       1 ]       14   0.130%   0.130% 
+(       1,       2 ]      258   2.400%   2.531% 
+(       2,       3 ]      441   4.103%   6.634% #
+(       3,       4 ]      371   3.452%  10.086% #
+(       4,       6 ]      457   4.252%  14.338% #
+(       6,      10 ]      609   5.666%  20.004% #
+(      10,      15 ]      444   4.131%  24.135% #
+(      15,      22 ]      384   3.573%  27.707% #
+(      22,      34 ]       74   0.689%  28.396% 
+(      34,      51 ]        7   0.065%  28.461% 
+(      51,      76 ]        2   0.019%  28.480% 
+(      76,     110 ]       35   0.326%  28.805% 
+(     110,     170 ]     1088  10.123%  38.928% ##
+(     170,     250 ]     1502  13.975%  52.903% ###
+(     250,     380 ]      784   7.294%  60.197% #
+(     380,     580 ]     1940  18.050%  78.247% ####
+(     580,     870 ]     1752  16.301%  94.548% ###
+(     870,    1300 ]      517   4.810%  99.358% #
+(    1300,    1900 ]       61   0.568%  99.926% 
+(    1900,    2900 ]        6   0.056%  99.981% 
+(    2900,    4400 ]        1   0.009%  99.991% 
+(    4400,    6600 ]        1   0.009% 100.000% 
+
+** Level 3 read latency histogram (micros):
+Count: 7440 Average: 245.7106  StdDev: 285.65
+Min: 1  Median: 159.2893  Max: 3442
+Percentiles: P50: 159.29 P75: 414.48 P99: 1222.76 P99.9: 1752.57 P99.99: 3284.00
+------------------------------------------------------
+[       0,       1 ]        3   0.040%   0.040% 
+(       1,       2 ]       46   0.618%   0.659% 
+(       2,       3 ]       78   1.048%   1.707% 
+(       3,       4 ]      170   2.285%   3.992% 
+(       4,       6 ]      602   8.091%  12.083% ##
+(       6,      10 ]      937  12.594%  24.677% ###
+(      10,      15 ]      639   8.589%  33.266% ##
+(      15,      22 ]      546   7.339%  40.605% #
+(      22,      34 ]      176   2.366%  42.970% 
+(      34,      51 ]       14   0.188%  43.159% 
+(      51,      76 ]        3   0.040%  43.199% 
+(      76,     110 ]        9   0.121%  43.320% 
+(     110,     170 ]      605   8.132%  51.452% ##
+(     170,     250 ]     1009  13.562%  65.013% ###
+(     250,     380 ]      573   7.702%  72.715% ##
+(     380,     580 ]      986  13.253%  85.968% ###
+(     580,     870 ]      712   9.570%  95.538% ##
+(     870,    1300 ]      314   4.220%  99.758% #
+(    1300,    1900 ]       14   0.188%  99.946% 
+(    1900,    2900 ]        3   0.040%  99.987% 
+(    2900,    4400 ]        1   0.013% 100.000% 
+
+** Level 4 read latency histogram (micros):
+Count: 2774 Average: 60.8529  StdDev: 133.08
+Min: 1  Median: 8.2949  Max: 1783
+Percentiles: P50: 8.29 P75: 20.60 P99: 566.00 P99.9: 1345.20 P99.99: 1783.00
+------------------------------------------------------
+[       0,       1 ]        1   0.036%   0.036% 
+(       1,       2 ]       46   1.658%   1.694% 
+(       2,       3 ]      129   4.650%   6.345% #
+(       3,       4 ]      169   6.092%  12.437% #
+(       4,       6 ]      758  27.325%  39.762% #####
+(       6,      10 ]      495  17.844%  57.606% ####
+(      10,      15 ]      205   7.390%  64.996% #
+(      15,      22 ]      347  12.509%  77.505% ###
+(      22,      34 ]      134   4.831%  82.336% #
+(      34,      51 ]        8   0.288%  82.624% 
+(      51,      76 ]        2   0.072%  82.696% 
+(     110,     170 ]       44   1.586%  84.283% 
+(     170,     250 ]      200   7.210%  91.492% #
+(     250,     380 ]      132   4.758%  96.251% #
+(     380,     580 ]       82   2.956%  99.207% #
+(     580,     870 ]       19   0.685%  99.892% 
+(    1300,    1900 ]        3   0.108% 100.000% 
+
+
+** DB Stats **
+Uptime(secs): 350.7 total, 346.7 interval
+Cumulative writes: 0 writes, 10M keys, 0 commit groups, 0.0 writes per commit group, ingest: 4.84 GB, 14.14 MB/s
+Cumulative WAL: 0 writes, 0 syncs, 0.00 writes per sync, written: 0.00 GB, 0.00 MB/s
+Cumulative stall: 00:04:44.835 H:M:S, 81.2 percent
+Interval writes: 0 writes, 9412K keys, 0 commit groups, 0.0 writes per commit group, ingest: 4667.78 MB, 13.47 MB/s
+Interval WAL: 0 writes, 0 syncs, 0.00 writes per sync, written: 0.00 GB, 0.00 MB/s
+Interval stall: 00:04:41.600 H:M:S, 81.2 percent
+Write Stall (count): write-buffer-manager-limit-stops: 0
+
+STATISTICS:
+rocksdb.block.cache.miss COUNT : 6979287
+rocksdb.block.cache.hit COUNT : 44876
+rocksdb.block.cache.add COUNT : 51590
+rocksdb.block.cache.add.failures COUNT : 0
+rocksdb.block.cache.index.miss COUNT : 27362
+rocksdb.block.cache.index.hit COUNT : 44876
+rocksdb.block.cache.index.add COUNT : 25795
+rocksdb.block.cache.index.bytes.insert COUNT : 156973095
+rocksdb.block.cache.filter.miss COUNT : 25795
+rocksdb.block.cache.filter.hit COUNT : 0
+rocksdb.block.cache.filter.add COUNT : 25795
+rocksdb.block.cache.filter.bytes.insert COUNT : 83973151
+rocksdb.block.cache.data.miss COUNT : 6926130
+rocksdb.block.cache.data.hit COUNT : 0
+rocksdb.block.cache.data.add COUNT : 0
+rocksdb.block.cache.data.bytes.insert COUNT : 0
+rocksdb.block.cache.bytes.read COUNT : 281992200
+rocksdb.block.cache.bytes.write COUNT : 240946246
+rocksdb.block.cache.compression.dict.miss COUNT : 0
+rocksdb.block.cache.compression.dict.hit COUNT : 0
+rocksdb.block.cache.compression.dict.add COUNT : 0
+rocksdb.block.cache.compression.dict.bytes.insert COUNT : 0
+rocksdb.block.cache.add.redundant COUNT : 0
+rocksdb.block.cache.index.add.redundant COUNT : 0
+rocksdb.block.cache.filter.add.redundant COUNT : 0
+rocksdb.block.cache.data.add.redundant COUNT : 0
+rocksdb.block.cache.compression.dict.add.redundant COUNT : 0
+rocksdb.secondary.cache.hits COUNT : 0
+rocksdb.secondary.cache.filter.hits COUNT : 0
+rocksdb.secondary.cache.index.hits COUNT : 0
+rocksdb.secondary.cache.data.hits COUNT : 0
+rocksdb.compressed.secondary.cache.dummy.hits COUNT : 0
+rocksdb.compressed.secondary.cache.hits COUNT : 0
+rocksdb.compressed.secondary.cache.promotions COUNT : 0
+rocksdb.compressed.secondary.cache.promotion.skips COUNT : 0
+rocksdb.bloom.filter.useful COUNT : 0
+rocksdb.bloom.filter.full.positive COUNT : 0
+rocksdb.bloom.filter.full.true.positive COUNT : 0
+rocksdb.bloom.filter.prefix.checked COUNT : 0
+rocksdb.bloom.filter.prefix.useful COUNT : 0
+rocksdb.bloom.filter.prefix.true.positive COUNT : 0
+rocksdb.persistent.cache.hit COUNT : 0
+rocksdb.persistent.cache.miss COUNT : 0
+rocksdb.sim.block.cache.hit COUNT : 0
+rocksdb.sim.block.cache.miss COUNT : 0
+rocksdb.memtable.hit COUNT : 0
+rocksdb.memtable.miss COUNT : 0
+rocksdb.l0.hit COUNT : 0
+rocksdb.l1.hit COUNT : 0
+rocksdb.l2andup.hit COUNT : 0
+rocksdb.compaction.key.drop.new COUNT : 0
+rocksdb.compaction.key.drop.obsolete COUNT : 0
+rocksdb.compaction.key.drop.range_del COUNT : 0
+rocksdb.compaction.key.drop.user COUNT : 0
+rocksdb.compaction.range_del.drop.obsolete COUNT : 0
+rocksdb.compaction.optimized.del.drop.obsolete COUNT : 0
+rocksdb.compaction.cancelled COUNT : 0
+rocksdb.compaction.aborted COUNT : 0
+rocksdb.number.keys.written COUNT : 10000000
+rocksdb.number.keys.read COUNT : 0
+rocksdb.number.keys.updated COUNT : 0
+rocksdb.bytes.written COUNT : 5200000000
+rocksdb.bytes.read COUNT : 0
+rocksdb.number.db.seek COUNT : 0
+rocksdb.number.db.next COUNT : 0
+rocksdb.number.db.prev COUNT : 0
+rocksdb.number.db.seek.found COUNT : 0
+rocksdb.number.db.next.found COUNT : 0
+rocksdb.number.db.prev.found COUNT : 0
+rocksdb.db.iter.bytes.read COUNT : 0
+rocksdb.number.iter.skip COUNT : 0
+rocksdb.number.reseeks.iteration COUNT : 0
+rocksdb.num.iterator.created COUNT : 0
+rocksdb.num.iterator.deleted COUNT : 0
+rocksdb.no.file.opens COUNT : 25795
+rocksdb.no.file.errors COUNT : 0
+rocksdb.stall.micros COUNT : 284835260
+rocksdb.db.mutex.wait.micros COUNT : 0
+rocksdb.number.multiget.get COUNT : 0
+rocksdb.number.multiget.keys.read COUNT : 0
+rocksdb.number.multiget.bytes.read COUNT : 0
+rocksdb.number.multiget.keys.found COUNT : 0
+rocksdb.number.merge.failures COUNT : 0
+rocksdb.getupdatessince.calls COUNT : 0
+rocksdb.wal.synced COUNT : 0
+rocksdb.wal.bytes COUNT : 0
+rocksdb.wal.precreate.hit COUNT : 0
+rocksdb.wal.precreate.miss COUNT : 0
+rocksdb.wal.precreate.waited COUNT : 0
+rocksdb.wal.precreate.wait.micros COUNT : 0
+rocksdb.wal.precreate.failed COUNT : 0
+rocksdb.write.self COUNT : 0
+rocksdb.write.other COUNT : 0
+rocksdb.write.wal COUNT : 0
+rocksdb.compact.read.bytes COUNT : 28798135902
+rocksdb.compact.write.bytes COUNT : 28590145536
+rocksdb.flush.write.bytes COUNT : 5163188902
+rocksdb.compact.read.marked.bytes COUNT : 0
+rocksdb.compact.read.periodic.bytes COUNT : 0
+rocksdb.compact.read.ttl.bytes COUNT : 0
+rocksdb.compact.write.marked.bytes COUNT : 0
+rocksdb.compact.write.periodic.bytes COUNT : 0
+rocksdb.compact.write.ttl.bytes COUNT : 0
+rocksdb.number.direct.load.table.properties COUNT : 0
+rocksdb.number.superversion_acquires COUNT : 0
+rocksdb.number.superversion_releases COUNT : 0
+rocksdb.number.superversion_cleanups COUNT : 0
+rocksdb.number.block.compressed COUNT : 0
+rocksdb.number.block.decompressed COUNT : 0
+rocksdb.bytes.compressed.from COUNT : 0
+rocksdb.bytes.compressed.to COUNT : 0
+rocksdb.bytes.compression_bypassed COUNT : 33537552711
+rocksdb.bytes.compression.rejected COUNT : 0
+rocksdb.number.block_compression_bypassed COUNT : 8205263
+rocksdb.number.block_compression_rejected COUNT : 0
+rocksdb.bytes.decompressed.from COUNT : 0
+rocksdb.bytes.decompressed.to COUNT : 0
+rocksdb.merge.operation.time.nanos COUNT : 0
+rocksdb.filter.operation.time.nanos COUNT : 0
+rocksdb.compaction.total.time.cpu_micros COUNT : 82210003
+rocksdb.row.cache.hit COUNT : 0
+rocksdb.row.cache.miss COUNT : 0
+rocksdb.read.amp.estimate.useful.bytes COUNT : 0
+rocksdb.read.amp.total.read.bytes COUNT : 0
+rocksdb.number.rate_limiter.drains COUNT : 0
+rocksdb.rate.limiter.bytes.read COUNT : 0
+rocksdb.rate.limiter.bytes.write COUNT : 0
+rocksdb.rate.limiter.requests.read COUNT : 0
+rocksdb.rate.limiter.requests.write COUNT : 0
+rocksdb.rate.limiter.delayed.requests.read COUNT : 0
+rocksdb.rate.limiter.delayed.requests.write COUNT : 0
+rocksdb.rate.limiter.total.wait.micros.read COUNT : 0
+rocksdb.rate.limiter.total.wait.micros.write COUNT : 0
+rocksdb.blobdb.num.put COUNT : 0
+rocksdb.blobdb.num.write COUNT : 0
+rocksdb.blobdb.num.get COUNT : 0
+rocksdb.blobdb.num.multiget COUNT : 0
+rocksdb.blobdb.num.seek COUNT : 0
+rocksdb.blobdb.num.next COUNT : 0
+rocksdb.blobdb.num.prev COUNT : 0
+rocksdb.blobdb.num.keys.written COUNT : 0
+rocksdb.blobdb.num.keys.read COUNT : 0
+rocksdb.blobdb.bytes.written COUNT : 0
+rocksdb.blobdb.bytes.read COUNT : 0
+rocksdb.blobdb.write.inlined COUNT : 0
+rocksdb.blobdb.write.inlined.ttl COUNT : 0
+rocksdb.blobdb.write.blob COUNT : 0
+rocksdb.blobdb.write.blob.ttl COUNT : 0
+rocksdb.blobdb.blob.file.bytes.written COUNT : 0
+rocksdb.blobdb.blob.file.bytes.read COUNT : 0
+rocksdb.blobdb.blob.file.synced COUNT : 0
+rocksdb.blobdb.blob.index.expired.count COUNT : 0
+rocksdb.blobdb.blob.index.expired.size COUNT : 0
+rocksdb.blobdb.blob.index.evicted.count COUNT : 0
+rocksdb.blobdb.blob.index.evicted.size COUNT : 0
+rocksdb.blobdb.gc.num.files COUNT : 0
+rocksdb.blobdb.gc.num.new.files COUNT : 0
+rocksdb.blobdb.gc.failures COUNT : 0
+rocksdb.blobdb.gc.num.keys.relocated COUNT : 0
+rocksdb.blobdb.gc.bytes.relocated COUNT : 0
+rocksdb.blobdb.fifo.num.files.evicted COUNT : 0
+rocksdb.blobdb.fifo.num.keys.evicted COUNT : 0
+rocksdb.blobdb.fifo.bytes.evicted COUNT : 0
+rocksdb.blobdb.cache.miss COUNT : 0
+rocksdb.blobdb.cache.hit COUNT : 0
+rocksdb.blobdb.cache.add COUNT : 0
+rocksdb.blobdb.cache.add.failures COUNT : 0
+rocksdb.blobdb.cache.bytes.read COUNT : 0
+rocksdb.blobdb.cache.bytes.write COUNT : 0
+rocksdb.txn.overhead.mutex.prepare COUNT : 0
+rocksdb.txn.overhead.mutex.old.commit.map COUNT : 0
+rocksdb.txn.overhead.duplicate.key COUNT : 0
+rocksdb.txn.overhead.mutex.snapshot COUNT : 0
+rocksdb.txn.get.tryagain COUNT : 0
+rocksdb.files.marked.trash COUNT : 0
+rocksdb.files.marked.trash.deleted COUNT : 0
+rocksdb.files.deleted.immediately COUNT : 20648
+rocksdb.error.handler.bg.error.count COUNT : 0
+rocksdb.error.handler.bg.io.error.count COUNT : 0
+rocksdb.error.handler.bg.retryable.io.error.count COUNT : 0
+rocksdb.error.handler.autoresume.count COUNT : 0
+rocksdb.error.handler.autoresume.retry.total.count COUNT : 0
+rocksdb.error.handler.autoresume.success.count COUNT : 0
+rocksdb.memtable.payload.bytes.at.flush COUNT : 5120000000
+rocksdb.memtable.garbage.bytes.at.flush COUNT : 0
+rocksdb.verify_checksum.read.bytes COUNT : 0
+rocksdb.backup.read.bytes COUNT : 0
+rocksdb.backup.write.bytes COUNT : 0
+rocksdb.remote.compact.read.bytes COUNT : 0
+rocksdb.remote.compact.write.bytes COUNT : 0
+rocksdb.remote.compact.resumed.bytes COUNT : 0
+rocksdb.hot.file.read.bytes COUNT : 0
+rocksdb.warm.file.read.bytes COUNT : 0
+rocksdb.cool.file.read.bytes COUNT : 0
+rocksdb.cold.file.read.bytes COUNT : 0
+rocksdb.ice.file.read.bytes COUNT : 0
+rocksdb.hot.file.read.count COUNT : 0
+rocksdb.warm.file.read.count COUNT : 0
+rocksdb.cool.file.read.count COUNT : 0
+rocksdb.cold.file.read.count COUNT : 0
+rocksdb.ice.file.read.count COUNT : 0
+rocksdb.last.level.read.bytes COUNT : 0
+rocksdb.last.level.read.count COUNT : 0
+rocksdb.non.last.level.read.bytes COUNT : 28838703162
+rocksdb.non.last.level.read.count COUNT : 49316
+rocksdb.last.level.seek.filtered COUNT : 0
+rocksdb.last.level.seek.filter.match COUNT : 0
+rocksdb.last.level.seek.data COUNT : 0
+rocksdb.last.level.seek.data.useful.no.filter COUNT : 0
+rocksdb.last.level.seek.data.useful.filter.match COUNT : 0
+rocksdb.non.last.level.seek.filtered COUNT : 0
+rocksdb.non.last.level.seek.filter.match COUNT : 0
+rocksdb.non.last.level.seek.data COUNT : 0
+rocksdb.non.last.level.seek.data.useful.no.filter COUNT : 0
+rocksdb.non.last.level.seek.data.useful.filter.match COUNT : 0
+rocksdb.block.checksum.compute.count COUNT : 7005082
+rocksdb.block.checksum.mismatch.count COUNT : 0
+rocksdb.multiget.coroutine.count COUNT : 0
+rocksdb.read.async.micros COUNT : 0
+rocksdb.async.read.error.count COUNT : 0
+rocksdb.table.open.prefetch.tail.miss COUNT : 0
+rocksdb.table.open.prefetch.tail.hit COUNT : 128975
+rocksdb.timestamp.filter.table.checked COUNT : 0
+rocksdb.timestamp.filter.table.filtered COUNT : 0
+rocksdb.readahead.trimmed COUNT : 0
+rocksdb.fifo.max.size.compactions COUNT : 0
+rocksdb.fifo.ttl.compactions COUNT : 0
+rocksdb.fifo.change_temperature.compactions COUNT : 0
+rocksdb.prefetch.bytes COUNT : 0
+rocksdb.prefetch.bytes.useful COUNT : 0
+rocksdb.prefetch.hits COUNT : 0
+rocksdb.footer.corruption.count COUNT : 0
+rocksdb.file.read.corruption.retry.count COUNT : 0
+rocksdb.file.read.corruption.retry.success.count COUNT : 0
+rocksdb.number.wbwi.ingest COUNT : 0
+rocksdb.sst.user.defined.index.load.fail.count COUNT : 0
+rocksdb.multiscan.prepare.calls COUNT : 0
+rocksdb.multiscan.prepare.errors COUNT : 0
+rocksdb.multiscan.blocks.prefetched COUNT : 0
+rocksdb.multiscan.blocks.from.cache COUNT : 0
+rocksdb.multiscan.prefetch.bytes COUNT : 0
+rocksdb.multiscan.prefetch.blocks.wasted COUNT : 0
+rocksdb.multiscan.io.requests COUNT : 0
+rocksdb.multiscan.io.coalesced.nonadjacent COUNT : 0
+rocksdb.multiscan.seek.errors COUNT : 0
+rocksdb.prefetch.memory.bytes.granted COUNT : 0
+rocksdb.prefetch.memory.bytes.released COUNT : 0
+rocksdb.prefetch.memory.requests.blocked COUNT : 0
+rocksdb.read.path.range.tombstones.inserted COUNT : 0
+rocksdb.read.path.range.tombstones.discarded COUNT : 0
+rocksdb.file.open.metadata.retrieved COUNT : 0
+rocksdb.file.open.metadata.passed COUNT : 0
+rocksdb.manifest.validation.failure.count COUNT : 0
+rocksdb.flush.reason.write_buffer_full COUNT : 1306
+rocksdb.flush.reason.write_buffer_manager COUNT : 0
+rocksdb.flush.reason.memtable_max_range_deletions COUNT : 0
+rocksdb.atomic_flush.request.reason.write_buffer_full COUNT : 0
+rocksdb.atomic_flush.request.reason.write_buffer_manager COUNT : 0
+rocksdb.atomic_flush.request.reason.memtable_max_range_deletions COUNT : 0
+rocksdb.atomic_flush.request.reason.other COUNT : 0
+rocksdb.checkpoint.read.bytes COUNT : 0
+rocksdb.checkpoint.write.bytes COUNT : 0
+rocksdb.file.submit.async.read.fallback COUNT : 0
+rocksdb.db.get.micros P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+rocksdb.db.write.micros P50 : 0.644308 P95 : 3.963668 P99 : 1087.165689 P100 : 18446744073709549568.000000 COUNT : 10000000 SUM : 301515313
+rocksdb.compaction.times.micros P50 : 23040.455840 P95 : 47187.008547 P99 : 755600.000000 P100 : 3525257.000000 COUNT : 4616 SUM : 224446987
+rocksdb.compaction.times.cpu_micros P50 : 7626.284971 P95 : 18257.057057 P99 : 226800.000000 P100 : 1513673.000000 COUNT : 4616 SUM : 82210003
+rocksdb.subcompaction.setup.times.micros P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+rocksdb.table.sync.micros P50 : 356.743119 P95 : 5909.588235 P99 : 6586.152941 P100 : 17384.000000 COUNT : 1307 SUM : 2140486
+rocksdb.compaction.outfile.sync.micros P50 : 224.923149 P95 : 802.351746 P99 : 3542.760563 P100 : 11041.000000 COUNT : 24488 SUM : 8457258
+rocksdb.wal.file.sync.micros P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+rocksdb.manifest.file.sync.micros P50 : 3833.793836 P95 : 6404.873516 P99 : 9297.750000 P100 : 20399.000000 COUNT : 11816 SUM : 50004107
+rocksdb.table.open.io.micros P50 : 128.866944 P95 : 398.577236 P99 : 566.349593 P100 : 6634.000000 COUNT : 25795 SUM : 3880737
+rocksdb.db.multiget.micros P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+rocksdb.read.block.compaction.micros P50 : 0.806844 P95 : 3.061444 P99 : 5.794834 P100 : 4547.000000 COUNT : 6926130 SUM : 25122170
+rocksdb.read.block.get.micros P50 : 2.210067 P95 : 10.672177 P99 : 31.137581 P100 : 1396.000000 COUNT : 53157 SUM : 263058
+rocksdb.write.raw.block.micros P50 : 0.592617 P95 : 1.863390 P99 : 8.899267 P100 : 17558.000000 COUNT : 8282393 SUM : 25596664
+rocksdb.numfiles.in.singlecompaction P50 : 2.794034 P95 : 3.914942 P99 : 4.037255 P100 : 276.000000 COUNT : 10505 SUM : 40919
+rocksdb.db.seek.micros P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+rocksdb.db.write.stall P50 : 1098.916703 P95 : 1686.531517 P99 : 4164.746835 P100 : 52545.000000 COUNT : 188424 SUM : 284835260
+rocksdb.sst.read.micros P50 : 228.722906 P95 : 1007.631244 P99 : 1264.438753 P100 : 6544.000000 COUNT : 49316 SUM : 17364663
+rocksdb.file.read.flush.micros P50 : 319.860491 P95 : 551.083744 P99 : 809.300000 P100 : 2230.000000 COUNT : 1307 SUM : 433578
+rocksdb.file.read.compaction.micros P50 : 215.723096 P95 : 1015.359545 P99 : 1265.588273 P100 : 6544.000000 COUNT : 48009 SUM : 16931085
+rocksdb.file.read.db.open.micros P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+rocksdb.file.read.get.micros P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+rocksdb.file.read.multiget.micros P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+rocksdb.file.read.db.iterator.micros P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+rocksdb.file.read.verify.db.checksum.micros P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+rocksdb.file.read.verify.file.checksums.micros P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+rocksdb.sst.write.micros P50 : 0.511669 P95 : 0.972170 P99 : 2.307726 P100 : 17557.000000 COUNT : 16590306 SUM : 21694724
+rocksdb.file.write.flush.micros P50 : 0.504618 P95 : 0.958774 P99 : 0.999144 P100 : 17557.000000 COUNT : 2512677 SUM : 6735400
+rocksdb.file.write.compaction.micros P50 : 0.512963 P95 : 0.974630 P99 : 2.638626 P100 : 8285.000000 COUNT : 14078414 SUM : 14963986
+rocksdb.file.write.db.open.micros P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+rocksdb.num.subcompactions.scheduled P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+rocksdb.bytes.per.read P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+rocksdb.bytes.per.write P50 : 520.000000 P95 : 520.000000 P99 : 520.000000 P100 : 520.000000 COUNT : 10000000 SUM : 5200000000
+rocksdb.bytes.per.multiget P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+rocksdb.compression.times.nanos P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+rocksdb.decompression.times.nanos P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+rocksdb.read.num.merge_operands P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+rocksdb.blobdb.key.size P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+rocksdb.blobdb.value.size P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+rocksdb.blobdb.write.micros P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+rocksdb.blobdb.get.micros P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+rocksdb.blobdb.multiget.micros P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+rocksdb.blobdb.seek.micros P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+rocksdb.blobdb.next.micros P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+rocksdb.blobdb.prev.micros P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+rocksdb.blobdb.blob.file.write.micros P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+rocksdb.blobdb.blob.file.read.micros P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+rocksdb.blobdb.blob.file.sync.micros P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+rocksdb.blobdb.compression.micros P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+rocksdb.blobdb.decompression.micros P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+rocksdb.db.flush.micros P50 : 24975.063939 P95 : 36659.146341 P99 : 47497.682927 P100 : 53827.000000 COUNT : 1307 SUM : 32558172
+rocksdb.sst.batch.size P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+rocksdb.multiget.io.batch.size P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+rocksdb.num.index.and.filter.blocks.read.per.level P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+rocksdb.num.sst.read.per.level P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+rocksdb.num.level.read.per.multiget P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+rocksdb.error.handler.autoresume.retry.count P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+rocksdb.async.read.bytes P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+rocksdb.poll.wait.micros P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+rocksdb.compaction.prefetch.bytes P50 : 2105344.000000 P95 : 2105344.000000 P99 : 2105344.000000 P100 : 2105344.000000 COUNT : 21954 SUM : 46136082432
+rocksdb.prefetched.bytes.discarded P50 : 7163.836715 P95 : 18375.746768 P99 : 28755.000000 P100 : 28755.000000 COUNT : 46443 SUM : 378919316
+rocksdb.async.prefetch.abort.micros P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+rocksdb.table.open.prefetch.tail.read.bytes P50 : 13891.414559 P95 : 22136.868300 P99 : 30827.373660 P100 : 32768.000000 COUNT : 25795 SUM : 389316608
+rocksdb.num.op.per.transaction P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+rocksdb.multiscan.op.prepare.iterators.micros P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+rocksdb.multiscan.prepare.micros P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+rocksdb.multiscan.blocks.per.prepare P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+rocksdb.iodispatcher.async.read.observed.completion.micros P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+rocksdb.iodispatcher.async.read.poll.wait.micros P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+rocksdb.iodispatcher.async.read.prefetch.lead.micros P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+rocksdb.block.key.distribution.cv P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+rocksdb.ingest.external.file.prepare.micros P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+rocksdb.ingest.external.file.run.micros P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+rocksdb.rate.limiter.wait.micros.read P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+rocksdb.rate.limiter.wait.micros.write P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+rocksdb.flush.memtable.memory.bytes P50 : 3599464.012251 P95 : 4065944.000000 P99 : 4065944.000000 P100 : 4065944.000000 COUNT : 1307 SUM : 5310462208
+rocksdb.flush.memtable.total.data.size.bytes P50 : 3599464.012251 P95 : 3944900.000000 P99 : 3944900.000000 P100 : 3944900.000000 COUNT : 1307 SUM : 5150000000
+rocksdb.flush.write_buffer_full.memtable.memory.bytes P50 : 4065392.000000 P95 : 4065944.000000 P99 : 4065944.000000 P100 : 4065944.000000 COUNT : 1306 SUM : 5309748616
+rocksdb.flush.write_buffer_manager.memtable.memory.bytes P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+rocksdb.open.and.compact.db.open.micros P50 : 0.000000 P95 : 0.000000 P99 : 0.000000 P100 : 0.000000 COUNT : 0 SUM : 0
+

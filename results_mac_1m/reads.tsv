@@ -1,0 +1,11 @@
+cache_mb	threads	exp_range	reads_per_thread	fill_total	fastest_ops_per_sec	calibration	variant
+1024	1	0	6850000	0	684884	auto_hyper_clock_cache=623515,lru_cache=684884	full
+1024	1	10	7810000	0	780226	auto_hyper_clock_cache=780226,lru_cache=736591	full
+1024	2	0	6530000	0	1304490	auto_hyper_clock_cache=1304490,lru_cache=1203123	full
+1024	2	10	7130000	0	1425358	auto_hyper_clock_cache=1425358,lru_cache=1315863	full
+1024	4	0	5860000	0	2342320	auto_hyper_clock_cache=2342320,lru_cache=2093320	full
+1024	4	10	6530000	0	2609235	auto_hyper_clock_cache=2609235,lru_cache=2329058	full
+1024	8	0	3720000	0	2972701	auto_hyper_clock_cache=2972701,lru_cache=2053741	full
+1024	8	10	4000000	0	3192599	auto_hyper_clock_cache=3192599,lru_cache=2149153	full
+1024	10	0	3440000	0	3433034	auto_hyper_clock_cache=3433034,lru_cache=2207924	full
+1024	10	10	3640000	0	3633120	auto_hyper_clock_cache=3633120,lru_cache=2306759	full

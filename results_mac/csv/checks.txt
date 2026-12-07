@@ -1,0 +1,22 @@
+runs: 612 repetitions of 204 configurations
+[PASS] measured lookups == threads x reads (0 mismatches)
+[INFO] multi-thread runs: warm-up data misses vary across repetitions by at most 2.2e-04 of the measured data accesses (bound on the W-subtraction error)
+[INFO] multi-thread runs: warm-up index misses vary across repetitions by at most 4.1e-04 of the measured index accesses (bound on the W-subtraction error)
+[INFO] multi-thread runs: warm-up filter misses vary across repetitions by at most 7.4e-05 of the measured filter accesses (bound on the W-subtraction error)
+[PASS] applied cache type / capacity / shard bits match the request (0 mismatches)
+[PASS] direct reads enabled in every run
+[PASS] HyperClockCache, 1 thread: miss counts for ratio 0 / 0.5 / 1 differ by at most 0.0e+00 of the accesses, the same as between repetitions (the ratio has no effect on HCC)
+[INFO] LRUCache in E0 (64 MB, 1 thread): index/filter miss ratio and throughput by ratio
+         skew 0  ratio 0:  index  18.43%  filter   3.54%  6,476 ops/s
+         skew 0  ratio 0.5:  index   4.64%  filter   0.85%  9,117 ops/s
+         skew 0  ratio 1:  index   0.02%  filter   0.01%  10,486 ops/s
+         skew 10  ratio 0:  index  16.46%  filter   3.17%  7,277 ops/s
+         skew 10  ratio 0.5:  index   6.60%  filter   1.21%  9,710 ops/s
+         skew 10  ratio 1:  index   0.03%  filter   0.01%  13,168 ops/s
+[PASS] 1-thread configurations: repetitions agree on miss counts (exactly in 93/93; max difference 0.0e+00 of the accesses)
+[INFO] throughput coefficient of variation across repetitions: median 0.010, max 0.156
+         0.156  fixed_hyper_clock_cache__c6144M__s6__r0.5__t1__x0__n2100000__vfull
+         0.104  lru_cache__c6144M__s6__r0.5__t1__x10__n2900000__vfull
+         0.095  lru_cache__c64M__s6__r0.5__t10__x0__n80000
+         0.089  auto_hyper_clock_cache__c6144M__s6__r0.5__t10__x0__n1490000__vfull
+         0.074  auto_hyper_clock_cache__c2048M__s6__r0.5__t10__x10__n300000

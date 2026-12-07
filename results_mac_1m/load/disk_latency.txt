@@ -1,0 +1,1 @@
+random 4 KB reads with fcntl(F_NOCACHE): n=2000 median=65.8 us  mean=65.9 us  p90=67.5 us  p99=73.5 us

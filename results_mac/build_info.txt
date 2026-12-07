@@ -1,0 +1,10 @@
+rocksdb_version=11.8.1
+rocksdb_commit=abeebd9630f11bd08c28b7bd43c7bdfc62050654
+build_date=2026-12-06T16:59:02-0500
+host=Berkay-MacBook-Pro.local
+os=Darwin 25.6.0 arm64
+compiler=Apple clang version 21.0.0 (clang-2100.1.1.101)
+make_vars=DEBUG_LEVEL=0 DISABLE_JEMALLOC=1
+opt_flags=-O2 -fno-omit-frame-pointer -momit-leaf-frame-pointer -DNDEBUG (Makefile, DEBUG_LEVEL=0)
+platform_cxxflags=-std=c++20 -faligned-new -DHAVE_ALIGNED_NEW -DROCKSDB_PLATFORM_POSIX -DROCKSDB_LIB_IO_POSIX -DOS_MACOSX -DSNAPPY -DGFLAGS=1 -DZLIB -DBZIP2 -DLZ4 -DZSTD -DROCKSDB_BACKTRACE -Wshorten-64-to-32 -DHAVE_UINT128_EXTENSION -DHAVE_FULLFSYNC
+db_bench_sha256=7c29b5a981eabaa974f2b3f6eb586415c88984161e4c579f354b91f5637f52b6

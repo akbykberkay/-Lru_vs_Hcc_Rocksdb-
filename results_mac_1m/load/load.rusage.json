@@ -1,0 +1,18 @@
+{
+ "returncode": 0,
+ "wall_s": 14.843304872512817,
+ "utime_s": 6.18,
+ "stime_s": 1.48,
+ "maxrss_kb": 122064.0,
+ "nvcsw": 16842,
+ "nivcsw": 6298,
+ "inblock": 0,
+ "oublock": 0,
+ "minflt": 8449,
+ "majflt": 11,
+ "start_epoch": 1796654763.4712372,
+ "rusage_source": "/usr/bin/time -l",
+ "cycles": 13437959268,
+ "instructions": 37302772505,
+ "peak_footprint_mb": 111.29737854003906
+}
