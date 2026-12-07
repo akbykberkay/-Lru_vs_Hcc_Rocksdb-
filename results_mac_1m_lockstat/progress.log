@@ -1,0 +1,77 @@
+2026-12-07T10:32:09-0500 [1/38] rep1 lru_cache 1024MB bits=6 ratio=0.5 t=2 x=0 full reads=6530000
+done: lru_cache__c1024M__s6__r0.5__t2__x0__n6530000__vfull rep1
+2026-12-07T10:32:22-0500 [2/38] rep1 auto_hyper_clock_cache 1024MB bits=5 ratio=0.5 t=2 x=0 full reads=6530000
+done: auto_hyper_clock_cache__c1024M__s5__r0.5__t2__x0__n6530000__vfull rep1
+2026-12-07T10:32:34-0500 [3/38] rep1 fixed_hyper_clock_cache 1024MB bits=5 ratio=0.5 t=2 x=0 full reads=6530000
+done: fixed_hyper_clock_cache__c1024M__s5__r0.5__t2__x0__n6530000__vfull rep1
+2026-12-07T10:32:46-0500 [4/38] rep1 lru_cache 1024MB bits=6 ratio=0.5 t=4 x=0 full reads=5860000
+done: lru_cache__c1024M__s6__r0.5__t4__x0__n5860000__vfull rep1
+2026-12-07T10:32:59-0500 [5/38] rep1 auto_hyper_clock_cache 1024MB bits=5 ratio=0.5 t=4 x=0 full reads=5860000
+done: auto_hyper_clock_cache__c1024M__s5__r0.5__t4__x0__n5860000__vfull rep1
+2026-12-07T10:33:11-0500 [6/38] rep1 fixed_hyper_clock_cache 1024MB bits=5 ratio=0.5 t=4 x=0 full reads=5860000
+done: fixed_hyper_clock_cache__c1024M__s5__r0.5__t4__x0__n5860000__vfull rep1
+2026-12-07T10:33:22-0500 [7/38] rep1 lru_cache 1024MB bits=6 ratio=0.5 t=8 x=0 full reads=3720000
+done: lru_cache__c1024M__s6__r0.5__t8__x0__n3720000__vfull rep1
+2026-12-07T10:33:39-0500 [8/38] rep1 auto_hyper_clock_cache 1024MB bits=5 ratio=0.5 t=8 x=0 full reads=3720000
+done: auto_hyper_clock_cache__c1024M__s5__r0.5__t8__x0__n3720000__vfull rep1
+2026-12-07T10:33:52-0500 [9/38] rep1 fixed_hyper_clock_cache 1024MB bits=5 ratio=0.5 t=8 x=0 full reads=3720000
+done: fixed_hyper_clock_cache__c1024M__s5__r0.5__t8__x0__n3720000__vfull rep1
+2026-12-07T10:34:04-0500 [10/38] rep1 lru_cache 1024MB bits=6 ratio=0.5 t=10 x=0 full reads=3440000
+done: lru_cache__c1024M__s6__r0.5__t10__x0__n3440000__vfull rep1
+2026-12-07T10:34:21-0500 [11/38] rep1 auto_hyper_clock_cache 1024MB bits=5 ratio=0.5 t=10 x=0 full reads=3440000
+done: auto_hyper_clock_cache__c1024M__s5__r0.5__t10__x0__n3440000__vfull rep1
+2026-12-07T10:34:34-0500 [12/38] rep1 fixed_hyper_clock_cache 1024MB bits=5 ratio=0.5 t=10 x=0 full reads=3440000
+done: fixed_hyper_clock_cache__c1024M__s5__r0.5__t10__x0__n3440000__vfull rep1
+2026-12-07T10:34:46-0500 [13/38] rep1 lru_cache 1024MB bits=6 ratio=0.5 t=2 x=10 full reads=7130000
+done: lru_cache__c1024M__s6__r0.5__t2__x10__n7130000__vfull rep1
+2026-12-07T10:34:59-0500 [14/38] rep1 auto_hyper_clock_cache 1024MB bits=5 ratio=0.5 t=2 x=10 full reads=7130000
+done: auto_hyper_clock_cache__c1024M__s5__r0.5__t2__x10__n7130000__vfull rep1
+2026-12-07T10:35:11-0500 [15/38] rep1 fixed_hyper_clock_cache 1024MB bits=5 ratio=0.5 t=2 x=10 full reads=7130000
+done: fixed_hyper_clock_cache__c1024M__s5__r0.5__t2__x10__n7130000__vfull rep1
+2026-12-07T10:35:23-0500 [16/38] rep1 lru_cache 1024MB bits=6 ratio=0.5 t=4 x=10 full reads=6530000
+done: lru_cache__c1024M__s6__r0.5__t4__x10__n6530000__vfull rep1
+2026-12-07T10:35:36-0500 [17/38] rep1 auto_hyper_clock_cache 1024MB bits=5 ratio=0.5 t=4 x=10 full reads=6530000
+done: auto_hyper_clock_cache__c1024M__s5__r0.5__t4__x10__n6530000__vfull rep1
+2026-12-07T10:35:48-0500 [18/38] rep1 fixed_hyper_clock_cache 1024MB bits=5 ratio=0.5 t=4 x=10 full reads=6530000
+done: fixed_hyper_clock_cache__c1024M__s5__r0.5__t4__x10__n6530000__vfull rep1
+2026-12-07T10:36:00-0500 [19/38] rep1 lru_cache 1024MB bits=6 ratio=0.5 t=8 x=10 full reads=4000000
+done: lru_cache__c1024M__s6__r0.5__t8__x10__n4000000__vfull rep1
+2026-12-07T10:36:16-0500 [20/38] rep1 auto_hyper_clock_cache 1024MB bits=5 ratio=0.5 t=8 x=10 full reads=4000000
+done: auto_hyper_clock_cache__c1024M__s5__r0.5__t8__x10__n4000000__vfull rep1
+2026-12-07T10:36:29-0500 [21/38] rep1 fixed_hyper_clock_cache 1024MB bits=5 ratio=0.5 t=8 x=10 full reads=4000000
+done: fixed_hyper_clock_cache__c1024M__s5__r0.5__t8__x10__n4000000__vfull rep1
+2026-12-07T10:36:41-0500 [22/38] rep1 lru_cache 1024MB bits=6 ratio=0.5 t=10 x=10 full reads=3640000
+done: lru_cache__c1024M__s6__r0.5__t10__x10__n3640000__vfull rep1
+2026-12-07T10:36:59-0500 [23/38] rep1 auto_hyper_clock_cache 1024MB bits=5 ratio=0.5 t=10 x=10 full reads=3640000
+done: auto_hyper_clock_cache__c1024M__s5__r0.5__t10__x10__n3640000__vfull rep1
+2026-12-07T10:37:11-0500 [24/38] rep1 fixed_hyper_clock_cache 1024MB bits=5 ratio=0.5 t=10 x=10 full reads=3640000
+done: fixed_hyper_clock_cache__c1024M__s5__r0.5__t10__x10__n3640000__vfull rep1
+2026-12-07T10:37:23-0500 [25/38] rep1 lru_cache 1024MB bits=0 ratio=0.5 t=10 x=0 full reads=3440000
+done: lru_cache__c1024M__s0__r0.5__t10__x0__n3440000__vfull rep1
+2026-12-07T10:39:32-0500 [26/38] rep1 lru_cache 1024MB bits=2 ratio=0.5 t=10 x=0 full reads=3440000
+done: lru_cache__c1024M__s2__r0.5__t10__x0__n3440000__vfull rep1
+2026-12-07T10:40:25-0500 [27/38] rep1 lru_cache 1024MB bits=4 ratio=0.5 t=10 x=0 full reads=3440000
+done: lru_cache__c1024M__s4__r0.5__t10__x0__n3440000__vfull rep1
+2026-12-07T10:40:52-0500 [28/38] rep1 auto_hyper_clock_cache 1024MB bits=0 ratio=0.5 t=10 x=0 full reads=3440000
+done: auto_hyper_clock_cache__c1024M__s0__r0.5__t10__x0__n3440000__vfull rep1
+2026-12-07T10:41:05-0500 [29/38] rep1 fixed_hyper_clock_cache 1024MB bits=0 ratio=0.5 t=10 x=0 full reads=3440000
+done: fixed_hyper_clock_cache__c1024M__s0__r0.5__t10__x0__n3440000__vfull rep1
+2026-12-07T10:41:17-0500 [30/38] rep1 auto_hyper_clock_cache 1024MB bits=2 ratio=0.5 t=10 x=0 full reads=3440000
+done: auto_hyper_clock_cache__c1024M__s2__r0.5__t10__x0__n3440000__vfull rep1
+2026-12-07T10:41:29-0500 [31/38] rep1 fixed_hyper_clock_cache 1024MB bits=2 ratio=0.5 t=10 x=0 full reads=3440000
+done: fixed_hyper_clock_cache__c1024M__s2__r0.5__t10__x0__n3440000__vfull rep1
+2026-12-07T10:41:41-0500 [32/38] rep1 lru_cache 1024MB bits=0 ratio=0.5 t=10 x=10 full reads=3640000
+done: lru_cache__c1024M__s0__r0.5__t10__x10__n3640000__vfull rep1
+2026-12-07T10:43:52-0500 [33/38] rep1 lru_cache 1024MB bits=2 ratio=0.5 t=10 x=10 full reads=3640000
+done: lru_cache__c1024M__s2__r0.5__t10__x10__n3640000__vfull rep1
+2026-12-07T10:44:46-0500 [34/38] rep1 lru_cache 1024MB bits=4 ratio=0.5 t=10 x=10 full reads=3640000
+done: lru_cache__c1024M__s4__r0.5__t10__x10__n3640000__vfull rep1
+2026-12-07T10:45:13-0500 [35/38] rep1 auto_hyper_clock_cache 1024MB bits=0 ratio=0.5 t=10 x=10 full reads=3640000
+done: auto_hyper_clock_cache__c1024M__s0__r0.5__t10__x10__n3640000__vfull rep1
+2026-12-07T10:45:26-0500 [36/38] rep1 fixed_hyper_clock_cache 1024MB bits=0 ratio=0.5 t=10 x=10 full reads=3640000
+done: fixed_hyper_clock_cache__c1024M__s0__r0.5__t10__x10__n3640000__vfull rep1
+2026-12-07T10:45:38-0500 [37/38] rep1 auto_hyper_clock_cache 1024MB bits=2 ratio=0.5 t=10 x=10 full reads=3640000
+done: auto_hyper_clock_cache__c1024M__s2__r0.5__t10__x10__n3640000__vfull rep1
+2026-12-07T10:45:50-0500 [38/38] rep1 fixed_hyper_clock_cache 1024MB bits=2 ratio=0.5 t=10 x=10 full reads=3640000
+done: fixed_hyper_clock_cache__c1024M__s2__r0.5__t10__x10__n3640000__vfull rep1
+2026-12-07T10:46:02-0500 all done
